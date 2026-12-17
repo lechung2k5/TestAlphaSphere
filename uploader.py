@@ -119,6 +119,7 @@ def _upload_single_article(
         file_search_store_name=store_name,
         config={
             "display_name": slug,
+            "mime_type": "text/markdown",
             "chunking_config": {
                 "white_space_config": {
                     "max_tokens_per_chunk": CHUNK_MAX_TOKENS,

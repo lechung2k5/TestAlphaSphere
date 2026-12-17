@@ -29,7 +29,10 @@ def load_state(state_path: Path) -> dict[str, Any]:
     """Load persisted Gemini sync state from JSON, returning empty defaults if missing."""
     if not state_path.exists():
         return {"store_name": "", "articles": {}}
-    data = json.loads(state_path.read_text(encoding="utf-8"))
+    raw = state_path.read_text(encoding="utf-8").strip()
+    if not raw:
+        return {"store_name": "", "articles": {}}
+    data = json.loads(raw)
     store_name = data.get("store_name", "")
     if not store_name.startswith("fileSearchStores/"):
         return {"store_name": "", "articles": {}}
