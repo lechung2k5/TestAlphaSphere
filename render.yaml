@@ -1,0 +1,12 @@
+services:
+  - type: cron
+    name: support-bot-daily-sync
+    runtime: docker
+    schedule: "0 2 * * *"
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_FILE_SEARCH_STORE
+        value: fileSearchStores/supportkbstore-78jxt06ehfl1
+      - key: MIN_ARTICLES
+        value: "30"
