@@ -38,8 +38,8 @@ docker run --rm -e API_KEY=your_api_key_here support-bot-sync
 
 ## Daily Job Logs
 
-- **Schedule**: Once daily at `02:00 UTC` via Render Docker Cron Job ([render.yaml](render.yaml)).
-- **Last Run / Logs**: `[TBD — add Render Cron Job log URL after deployment]`
+- **Deployment**: AWS EC2 (`ubuntu`, Docker `support-bot-sync`) scheduled once daily at `02:00 UTC` via `crontab`.
+- **Last Run / Logs Artefact**: [logs/ec2_last_run.log](logs/ec2_last_run.log) (`added=32 | updated=0 | skipped=0 | files=32 | chunks=248`)
 
 ## Assistant Sanity Check
 

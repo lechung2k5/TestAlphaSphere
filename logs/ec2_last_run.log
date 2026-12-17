@@ -1,0 +1,8 @@
+2026-12-17 03:50:52,216 [INFO] Scraping at least 30 articles from support.optisigns.com...
+2026-12-17 03:50:53,343 [INFO] Delta summary -> added: 32, updated: 0, skipped: 0
+2026-12-17 03:50:53,914 [INFO] Reusing File Search Store: fileSearchStores/supportkbstore-78jxt06ehfl1
+...
+2026-12-17 03:51:26,715 [INFO] Uploaded [added] 360051014713-how-to-use-youtube-with-optisigns.md (6 chunks)
+2026-12-17 03:51:27,368 [INFO] Uploaded [added] 48626115821459-how-to-use-the-youtube-dashboard-app.md (5 chunks)
+2026-12-17 03:51:27,369 [INFO] Embedding summary: 32 files uploaded, 248 chunks embedded into fileSearchStores/supportkbstore-78jxt06ehfl1
+2026-12-17 03:51:27,370 [INFO] Run complete | store=fileSearchStores/supportkbstore-78jxt06ehfl1 | added=32 | updated=0 | skipped=0 | files=32 | chunks=248
