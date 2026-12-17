@@ -38,8 +38,8 @@ docker run --rm -e API_KEY=your_api_key_here support-bot-sync
 
 ## Daily Job Logs
 
-- **Schedule**: Once daily at `02:00 UTC` via GitHub Actions Docker cron job ([daily-sync.yml](.github/workflows/daily-sync.yml)).
-- **Last Run / Logs**: [GitHub Actions — Daily Knowledge Base Sync](https://github.com/lechung2k5/TestAlphaSphere-/actions/workflows/daily-sync.yml)
+- **Schedule**: Once daily at `02:00 UTC` via Render Docker Cron Job ([render.yaml](render.yaml)).
+- **Last Run / Logs**: `[TBD — add Render Cron Job log URL after deployment]`
 
 ## Assistant Sanity Check
 
