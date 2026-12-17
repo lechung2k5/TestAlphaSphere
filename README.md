@@ -33,16 +33,16 @@ docker run --rm -e API_KEY=your_api_key_here support-bot-sync
 ## Chunking Strategy
 
 - Articles are fetched via the Zendesk Help Center API, cleaned of navigation/ads, and saved as `<slug>.md` with `Article URL` metadata at the top for citation.
-- Markdown files are uploaded programmatically via the Python SDK (`uploader.py`) using token-based chunking (`800` tokens per chunk, `400` tokens overlap) so headings and step-by-step instructions stay intact across chunk boundaries.
+- Markdown files are uploaded programmatically via the Python SDK (`uploader.py`) into a Google Gemini File Search Store using token-based chunking (`500` tokens per chunk, `100` tokens overlap — within Gemini File Search's 512-token chunk limit) so headings and step-by-step instructions stay intact across chunk boundaries.
 - Upload logs report total files processed and chunks embedded, while daily runs log `added`, `updated`, and `skipped` counts.
 
 ## Daily Job Logs
 
-- **Schedule**: Once daily via cloud cron job.
-- **Last Run / Logs**: `[TBD — add deployed job log URL after deployment]`
+- **Schedule**: Once daily at `02:00 UTC` via GitHub Actions Docker cron job ([daily-sync.yml](.github/workflows/daily-sync.yml)).
+- **Last Run / Logs**: [GitHub Actions — Daily Knowledge Base Sync](https://github.com/lechung2k5/TestAlphaSphere-/actions/workflows/daily-sync.yml)
 
 ## Assistant Sanity Check
 
 Prompt tested: `"How do I add a YouTube video?"`
 
-- **Screenshot**: `[TBD — add screenshot of assistant reply with Article URL citations]`
+![OptiBot answering How do I add a YouTube video](screenshots/optibot_youtube_check.png)
